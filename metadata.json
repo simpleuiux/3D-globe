@@ -1,0 +1,5 @@
+{
+  "name": "HoloGlobe 3D",
+  "description": "A futuristic, interactive holographic globe visualization using React Three Fiber.",
+  "requestFramePermissions": []
+}
